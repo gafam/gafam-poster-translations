@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: The GAFAM poster campaign translations 2018\n"
 "Report-Msgid-Bugs-To: <tech@gafam.info>\n"
 "POT-Creation-Date: 2018-01-12 03:44+0100\n"
-"PO-Revision-Date: 2026-12-18 11:32+0000\n"
+"PO-Revision-Date: 2026-12-19 12:51+0000\n"
 "Last-Translator: ButterflyOfFire <boffire@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Kabyle <https://hosted.weblate.org/projects/gafam/"
 "translations/kab/>\n"
@@ -24,9 +24,15 @@ msgstr "Google"
 
 msgid "google-body"
 msgstr ""
+"YETTSIFFI\n"
+"TIDMI-K"
 
 msgid "google-footer"
 msgstr ""
+"Google iferren-ak-d ayen kan\n"
+"ara twaliḍ deg unadi akked YouTube.\n"
+"Yettɛassa ayen i txeddmeḍ, yettissin acu i k-iɛeǧben,\n"
+"sakin ur k-d-yettak ara ayen-nniḍen"
 
 # Apple
 msgid "apple-title"
@@ -34,9 +40,16 @@ msgstr "Apple"
 
 msgid "apple-body"
 msgstr ""
+"TEẒRA\n"
+"ANDA\n"
+"TELLA\n"
+"YEMMA-K"
 
 msgid "apple-footer"
 msgstr ""
+"Ma tella ɣur-k tiliɣṛi tuḥrict s iOS neɣ Android,\n"
+"tettaǧǧa Apple, Google d yisnasen-nsen ad skelsen\n"
+"adig-ik, tikwal mebla ma nnan-ak-d neɣ cawṛen-k"
 
 # Facebook
 msgid "facebook-title"
@@ -44,9 +57,16 @@ msgstr "facebook"
 
 msgid "facebook-body"
 msgstr ""
+"YESSENQAD\n"
+"AYEN\n"
+"TZEMREḌ\n"
+"AD T-TEƔREḌ"
 
 msgid "facebook-footer"
 msgstr ""
+"Facebook iferren igburen n usuddem-ik n yisallen\n"
+"akken ad yesleḍ tisedmirin-ik yerna\n"
+"ad k-yeḥṣer deg tcelfuḍt-is"
 
 # Amazon
 msgid "amazon-title"
@@ -54,16 +74,29 @@ msgstr "amazon"
 
 msgid "amazon-body"
 msgstr ""
+"YEẒRA\n"
+"ANTI\n"
+"TIRZAF\n"
+"ARA D-TEṬṬFEḌ"
 
 msgid "amazon-footer"
 msgstr ""
+"Mi ara ttwaselḍent s tuget, tikliwin iɣef tɣileḍ\n"
+"ur sɛint ara azal zemrent ad d-sbeggnent aṭas\n"
+"ɣef timmadit-ik, ayen tettṛaǧuḍ d wid i k-d-yezzin"
 
 # Microsoft
 msgid "microsoft-title"
-msgstr ""
+msgstr "Microsoft"
 
 msgid "microsoft-body"
 msgstr ""
+"TESSIRID\n"
+"ALLAƔ\n"
+"N TARWA-K"
 
 msgid "microsoft-footer"
 msgstr ""
+"Microsoft tettaɣ amkan-is deg yiɣerbazen\n"
+"d tesdawiyin s ustenyi n yimtawayen akken\n"
+"ad tessileɣ iselmaden d yinelmaden"
